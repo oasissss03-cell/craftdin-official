@@ -1,0 +1,407 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CraftdIn | Professional Minecraft Network</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="nav">
+      <a class="brand" href="#top" aria-label="CraftdIn home">
+        <span class="brand-mark">C</span>
+        <span>CraftdIn</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="servers.html">Servers to Play</a>
+        <a href="marketplace.html">Talent Marketplace</a>
+        <a href="hiring.html">Hiring</a>
+        <a href="communities.html">Teams</a>
+        <a href="profiles.html">Profiles</a>
+        <a href="about.html">About Us</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="ghost-button" data-modal="login">Log in</button>
+        <button class="primary-button small" data-modal="register">Join beta</button>
+      </div>
+      <button class="menu-button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero section-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span></span> Centralized Minecraft discovery network</div>
+          <h1>Build Your Minecraft Network.</h1>
+          <p>The professional platform for Minecraft servers, creators, builders, and developers.</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="servers.html">Browse Servers</a>
+            <a class="secondary-button" href="marketplace.html">Find Talent</a>
+          </div>
+          <div class="trust-strip" aria-label="Platform trust indicators">
+            <div><strong>Verified</strong><span>profiles and portfolios</span></div>
+            <div><strong>Filtered</strong><span>servers, roles, playstyles</span></div>
+            <div><strong>Escrow</strong><span>protected commissions</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal" aria-label="Minecraft inspired server network illustration">
+          <div class="portal-frame">
+            <div class="portal-core"></div>
+            <div class="floating-block block-a"></div>
+            <div class="floating-block block-b"></div>
+            <div class="floating-block block-c"></div>
+            <div class="server-spire">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="redstone-line"></div>
+            <div class="visual-card talent-card">
+              <span class="status-dot"></span>
+              <strong>Verified talent match</strong>
+              <small>Builder, developer, and staff roles organized</small>
+            </div>
+            <div class="visual-card contract-card">
+              <strong>Server listing verified</strong>
+              <small>Player count, staff, tags, and reputation</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-grid reveal">
+        <div>
+          <p class="section-kicker">Why CraftdIn exists</p>
+          <h2>Replace chaotic Discord discovery with a trusted professional network.</h2>
+        </div>
+        <p>CraftdIn gives Minecraft communities a dedicated place to discover servers, hire staff, showcase portfolios, create teams, verify reputation, and safely manage commissions. The goal is organization, trust, and discoverability for serious server owners, creators, and players.</p>
+      </section>
+
+      <section class="section-tabs reveal" aria-label="CraftdIn sections">
+        <a href="servers.html">Servers to Play</a>
+        <a href="marketplace.html">Talent Marketplace</a>
+        <a href="hiring.html">Hiring / Recruitment</a>
+        <a href="communities.html">Communities & Teams</a>
+        <a href="profiles.html">User Profiles / Portfolios</a>
+      </section>
+
+      <section class="servers-section" id="servers">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Servers to Play</p>
+          <h2>Browse Minecraft servers by platform, playstyle, reputation, and hiring status.</h2>
+        </div>
+        <div class="browser-layout">
+          <aside class="filter-panel reveal">
+            <h3>Filter servers</h3>
+            <div class="filters stacked" data-filter-group="server">
+              <button class="filter active" data-filter="all">All</button>
+              <button class="filter" data-filter="java">Java</button>
+              <button class="filter" data-filter="bedrock">Bedrock</button>
+              <button class="filter" data-filter="smp">SMP</button>
+              <button class="filter" data-filter="anarchy">Anarchy</button>
+              <button class="filter" data-filter="long-term">Long-Term Building</button>
+              <button class="filter" data-filter="pvp">PvP</button>
+              <button class="filter" data-filter="creative">Creative</button>
+              <button class="filter" data-filter="economy">Economy</button>
+              <button class="filter" data-filter="roleplay">Roleplay</button>
+              <button class="filter" data-filter="minigames">Minigames</button>
+              <button class="filter" data-filter="modded">Modded</button>
+              <button class="filter" data-filter="vanilla">Vanilla</button>
+              <button class="filter" data-filter="survival">Survival</button>
+            </div>
+          </aside>
+          <div class="server-results reveal">
+            <div class="search-wrap">
+              <span>Search</span>
+              <input id="serverSearch" type="search" placeholder="Search tags, playstyles, platform, or hiring status..." />
+            </div>
+            <div class="server-list">
+              <article class="server-card" data-category="java smp long-term survival economy">
+                <div class="server-banner banner-emerald"><span>Server Page Template</span></div>
+                <div class="server-body">
+                  <div>
+                    <h3>Verified SMP Server Listing</h3>
+                    <p>A structured server profile for survival communities with long-term building, economy systems, staff transparency, and public reputation.</p>
+                  </div>
+                  <div class="server-statline"><span>Player count: live metric</span><span>Hiring: open</span><span>Reviews: verified</span></div>
+                  <div class="skill-tags"><span>Java</span><span>SMP</span><span>Long-Term Building</span><span>Survival</span><span>Economy</span></div>
+                </div>
+              </article>
+              <article class="server-card" data-category="bedrock pvp minigames survival">
+                <div class="server-banner banner-diamond"><span>Crossplay Listing Template</span></div>
+                <div class="server-body">
+                  <div>
+                    <h3>Verified PvP & Minigames Listing</h3>
+                    <p>A discoverable listing for competitive communities with platform support, screenshots, player activity, Discord access, and moderation notes.</p>
+                  </div>
+                  <div class="server-statline"><span>Player count: live metric</span><span>Hiring: limited</span><span>Reviews: verified</span></div>
+                  <div class="skill-tags"><span>Bedrock</span><span>PvP</span><span>Minigames</span><span>Survival</span></div>
+                </div>
+              </article>
+              <article class="server-card" data-category="java modded roleplay creative anarchy vanilla">
+                <div class="server-banner banner-portal"><span>Specialty Server Template</span></div>
+                <div class="server-body">
+                  <div>
+                    <h3>Verified Specialty Server Listing</h3>
+                    <p>A flexible profile for modded, roleplay, creative, vanilla, or anarchy communities with clear rules, staff list, tags, and safety signals.</p>
+                  </div>
+                  <div class="server-statline"><span>Player count: live metric</span><span>Hiring: visible status</span><span>Reviews: verified</span></div>
+                  <div class="skill-tags"><span>Java</span><span>Modded</span><span>Roleplay</span><span>Creative</span><span>Anarchy</span><span>Vanilla</span></div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+        <div class="server-detail reveal">
+          <div class="server-page-preview">
+            <div class="server-logo">S</div>
+            <div>
+              <p class="section-kicker">Server page preview</p>
+              <h3>What every server page includes</h3>
+              <p>Banner/logo, screenshots, description, player count, Discord link, owner and staff list, hiring status, reviews, reputation, tags, and categories.</p>
+            </div>
+          </div>
+          <div class="screenshot-grid" aria-label="Server screenshots preview"><span></span><span></span><span></span></div>
+        </div>
+      </section>
+
+      <section class="features" id="features">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Platform tools</p>
+          <h2>Everything serious communities need to discover, hire, and collaborate with confidence.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal"><span class="icon">V</span><h3>Verified Portfolios</h3><p>Proof-backed work history, screenshots, server links, and role validation.</p></article>
+          <article class="feature-card reveal"><span class="icon">S</span><h3>Server Discovery</h3><p>Browse Minecraft servers by platform, playstyle, tags, staff, and reputation.</p></article>
+          <article class="feature-card reveal"><span class="icon">E</span><h3>Secure Contracts & Escrow</h3><p>Milestones, delivery approvals, and payment protection for commissions.</p></article>
+          <article class="feature-card reveal"><span class="icon">R</span><h3>Reputation & Reviews</h3><p>Trusted ratings from real collaborations, not anonymous shoutouts.</p></article>
+          <article class="feature-card reveal"><span class="icon">T</span><h3>Team Formation</h3><p>Build trusted squads for launches, events, seasons, and network expansions.</p></article>
+          <article class="feature-card reveal"><span class="icon">AI</span><h3>AI Talent Matching</h3><p>Match server needs with creators by skill, style, availability, and budget.</p></article>
+          <article class="feature-card reveal"><span class="icon">P</span><h3>Server Profiles</h3><p>Showcase player counts, genre, tech stack, openings, and community values.</p></article>
+          <article class="feature-card reveal"><span class="icon">G</span><h3>Portfolio Galleries</h3><p>Show builds, plugins, maps, art, events, social campaigns, and proof of work.</p></article>
+        </div>
+      </section>
+
+      <section class="marketplace section-grid" id="marketplace">
+        <div class="jobs-panel reveal">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Talent Marketplace</p>
+              <h2>Professional Minecraft talent directory</h2>
+            </div>
+            <button class="primary-button small" data-modal="register">Create profile</button>
+          </div>
+          <div class="filters" role="group" aria-label="Talent filters" data-filter-group="talent">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="builder">Builder</button>
+            <button class="filter" data-filter="developer">Plugin Developer</button>
+            <button class="filter" data-filter="staff">Moderator/Admin</button>
+            <button class="filter" data-filter="configurator">Configurator</button>
+            <button class="filter" data-filter="writer">Lore Writer</button>
+            <button class="filter" data-filter="host">Event Host</button>
+            <button class="filter" data-filter="marketer">TikTok Marketer</button>
+          </div>
+          <div class="search-wrap">
+            <span>Search</span>
+            <input id="talentSearch" type="search" placeholder="Search skills, specialties, pricing, or availability..." />
+          </div>
+          <div class="talent-list">
+            <article class="talent-row" data-category="builder configurator">
+              <span class="avatar emerald">B</span>
+              <div><h3>Verified Builder Profile</h3><p>Portfolio gallery, specialties, optional pricing, availability, verified reviews, and media links.</p></div>
+              <strong>Available</strong>
+            </article>
+            <article class="talent-row" data-category="developer configurator">
+              <span class="avatar diamond">D</span>
+              <div><h3>Verified Plugin Developer Profile</h3><p>Past server work, plugin categories, code delivery history, badges, reviews, and escrow-ready offers.</p></div>
+              <strong>Limited slots</strong>
+            </article>
+            <article class="talent-row" data-category="staff host writer marketer">
+              <span class="avatar purple">M</span>
+              <div><h3>Verified Community Operator Profile</h3><p>Moderator/admin experience, event hosting, lore writing, TikTok marketing, and reputation history.</p></div>
+              <strong>Open to work</strong>
+            </article>
+          </div>
+        </div>
+        <aside class="dashboard-card reveal" id="dashboard">
+          <div class="dashboard-top">
+            <span class="status-dot"></span>
+            <strong>Dashboard preview</strong>
+          </div>
+          <div class="dashboard-stats">
+            <div><strong>24</strong><span>Applicants</span></div>
+            <div><strong>7</strong><span>Vetted</span></div>
+            <div><strong>3</strong><span>Contracts</span></div>
+          </div>
+          <div class="notification">
+            <span>AI</span>
+            <p><strong>Match found</strong> A verified creator matches your server brief, budget, and required skills.</p>
+          </div>
+          <div class="message-ui">
+            <div class="message mine">Can you share verified portfolio examples?</div>
+            <div class="message theirs">Yes, the gallery and reviews are attached.</div>
+          </div>
+          <div class="gallery-mini" aria-label="Portfolio gallery preview">
+            <span></span><span></span><span></span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="hiring-section" id="hiring">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Hiring / Recruitment</p>
+          <h2>Structured hiring boards for server owners replacing scattered Discord posts.</h2>
+        </div>
+        <div class="job-list expanded reveal">
+          <article class="job-card" data-category="builder"><span>Build</span><h3>Builder recruitment template</h3><p>Scope, style references, budget, timeline, portfolio requirements, and escrow milestones.</p><strong>Contract ready</strong></article>
+          <article class="job-card" data-category="dev"><span>Code</span><h3>Plugin developer recruitment template</h3><p>Server version, plugin stack, dependencies, deliverables, testing requirements, and maintenance terms.</p><strong>Escrow supported</strong></article>
+          <article class="job-card" data-category="staff"><span>Staff</span><h3>Moderator/admin recruitment template</h3><p>Community size, responsibilities, moderation tools, schedule expectations, and trust requirements.</p><strong>Vetting enabled</strong></article>
+          <article class="job-card" data-category="creator"><span>Media</span><h3>Creator and marketing recruitment template</h3><p>Launch goals, audience, deliverables, campaign timing, social links, and performance expectations.</p><strong>Review based</strong></article>
+        </div>
+      </section>
+
+      <section class="communities-section" id="communities">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Communities & Teams</p>
+          <h2>Create organized teams for launches, events, staff departments, and creator groups.</h2>
+        </div>
+        <div class="community-grid">
+          <article class="community-card reveal"><h3>Launch teams</h3><p>Group builders, developers, moderators, artists, writers, and marketers around a server launch plan.</p></article>
+          <article class="community-card reveal"><h3>Staff departments</h3><p>Separate moderation, appeals, events, support, development, and content roles with clear ownership.</p></article>
+          <article class="community-card reveal"><h3>Reputation trails</h3><p>Track team contributions, project outcomes, reviews, badges, and verified collaboration history.</p></article>
+        </div>
+      </section>
+
+      <section class="profile-preview" id="profiles">
+        <div class="section-heading reveal">
+          <p class="section-kicker">User Profiles / Portfolios</p>
+          <h2>Profiles that make skill, reputation, pricing, and availability obvious.</h2>
+        </div>
+        <div class="profile-grid">
+          <article class="profile-card reveal">
+            <div class="portfolio-strip build"></div>
+            <div class="profile-top"><span class="avatar emerald">B</span><span class="available">Available</span></div>
+            <h3>Builder Portfolio</h3>
+            <p>Professional profile template</p>
+            <div class="skill-tags"><span>Build style</span><span>Gallery</span><span>Pricing optional</span></div>
+            <div class="profile-meta"><span>Rating and reviews</span><span>Past servers verified privately</span></div>
+          </article>
+          <article class="profile-card reveal">
+            <div class="portfolio-strip code"></div>
+            <div class="profile-top"><span class="avatar diamond">P</span><span class="available busy">Limited</span></div>
+            <h3>Plugin Developer Portfolio</h3>
+            <p>Professional profile template</p>
+            <div class="skill-tags"><span>Paper</span><span>Config</span><span>Custom systems</span></div>
+            <div class="profile-meta"><span>Verification badges</span><span>Social and media links</span></div>
+          </article>
+          <article class="profile-card reveal">
+            <div class="portfolio-strip mod"></div>
+            <div class="profile-top"><span class="avatar purple">A</span><span class="available">Available</span></div>
+            <h3>Admin / Moderator Portfolio</h3>
+            <p>Professional profile template</p>
+            <div class="skill-tags"><span>Moderation</span><span>Appeals</span><span>Events</span></div>
+            <div class="profile-meta"><span>Availability status</span><span>Reputation history</span></div>
+          </article>
+          <article class="profile-card reveal">
+            <div class="portfolio-strip creator"></div>
+            <div class="profile-top"><span class="avatar ruby">C</span><span class="available">Available</span></div>
+            <h3>Creator / Marketer Portfolio</h3>
+            <p>Professional profile template</p>
+            <div class="skill-tags"><span>TikTok</span><span>Trailers</span><span>Launches</span></div>
+            <div class="profile-meta"><span>Media links</span><span>Campaign examples</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="stats reveal" aria-label="Community statistics">
+        <div><strong data-count="1840">1,840</strong><span>Indexed Servers</span></div>
+        <div><strong data-count="12600">12,600</strong><span>Verified Creators</span></div>
+        <div><strong data-count="3920">3,920</strong><span>Jobs Posted</span></div>
+        <div><strong data-count="8700">8,700</strong><span>Successful Contracts</span></div>
+      </section>
+
+      <section class="testimonials">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Community trust</p>
+          <h2>Built for people who take their servers seriously.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <blockquote class="reveal">"CraftdIn makes server discovery feel organized instead of scattered across Discord channels."<span>Server owner preview feedback</span></blockquote>
+          <blockquote class="reveal">"The marketplace format helps creators present skills, proof, availability, and reviews in one place."<span>Creator preview feedback</span></blockquote>
+          <blockquote class="reveal">"Structured hiring templates make recruitment clearer for both staff and server owners."<span>Community operations preview feedback</span></blockquote>
+        </div>
+      </section>
+
+      <section class="team-section" id="team">
+        <div class="section-heading reveal">
+          <p class="section-kicker">About Us</p>
+          <h2>Built by people who understand Minecraft communities.</h2>
+        </div>
+        <div class="team-grid">
+          <article class="team-card reveal">
+            <div class="team-avatar">O</div>
+            <div>
+              <h3>Oasisss</h3>
+              <p>Co-founder focused on product direction, community trust, and making discovery feel professional for server owners.</p>
+            </div>
+          </article>
+          <article class="team-card reveal">
+            <div class="team-avatar diamond">B</div>
+            <div>
+              <h3>BPKOfficial</h3>
+              <p>Co-founder focused on platform strategy, creator workflows, and tools that help teams collaborate safely.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="final-cta reveal">
+        <div class="portal-slice"></div>
+        <h2>Create your CraftdIn profile and build your network.</h2>
+        <p>Find trusted talent, browse servers, organize hiring, protect commissions, and grow stronger Minecraft communities.</p>
+        <button class="primary-button" data-modal="register">Create account</button>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand" href="#top"><span class="brand-mark">C</span><span>CraftdIn</span></a>
+      <div class="footer-links">
+        <a href="servers.html">Servers</a>
+        <a href="marketplace.html">Marketplace</a>
+        <a href="hiring.html">Hiring</a>
+        <a href="communities.html">Teams</a>
+        <a href="profiles.html">Profiles</a>
+        <a href="about.html">About Us</a>
+        <a href="#top">Support</a>
+        <a href="#top">Discord</a>
+        <a href="#top">Terms of Service</a>
+        <a href="#top">Privacy Policy</a>
+      </div>
+      <div class="socials" aria-label="Social media links">
+        <a href="#top" aria-label="X">X</a>
+        <a href="#top" aria-label="YouTube">YT</a>
+        <a href="#top" aria-label="Discord">DC</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop" hidden>
+    <section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-modal" aria-label="Close modal">x</button>
+      <p class="section-kicker" id="modalKicker">Welcome back</p>
+      <h2 id="modalTitle">Log in to CraftdIn</h2>
+      <form>
+        <label>Email <input type="email" placeholder="you@server.com" /></label>
+        <label>Password <input type="password" placeholder="Password" /></label>
+        <button class="primary-button" type="button">Continue</button>
+      </form>
+      <p class="modal-note">Mockup only. Authentication flow preview for the product concept.</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Talent Marketplace | CraftdIn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="nav">
+      <a class="brand" href="index.html"><span class="brand-mark">C</span><span>CraftdIn</span></a>
+      <nav class="nav-links" aria-label="Primary navigation"><a href="servers.html">Servers to Play</a><a href="marketplace.html">Talent Marketplace</a><a href="hiring.html">Hiring</a><a href="communities.html">Teams</a><a href="profiles.html">Profiles</a><a href="about.html">About Us</a></nav>
+      <div class="nav-actions"><button class="ghost-button" data-modal="login">Log in</button><button class="primary-button small" data-modal="register">Join beta</button></div>
+      <button class="menu-button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </header>
+    <main>
+      <section class="page-hero reveal">
+        <p class="section-kicker">Talent Marketplace</p>
+        <h1>LinkedIn meets Fiverr for Minecraft talent.</h1>
+        <p>Creators can advertise skills, prove past work, show pricing, set availability, and build reputation in one professional place.</p>
+      </section>
+      <section class="marketplace section-grid">
+        <div class="jobs-panel reveal">
+          <div class="panel-header"><div><p class="section-kicker">Browse talent</p><h2>Find the right role fast</h2></div><button class="primary-button small" data-modal="register">Create profile</button></div>
+          <div class="filters" data-filter-group="talent"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="builder">Builder</button><button class="filter" data-filter="developer">Plugin Developer</button><button class="filter" data-filter="staff">Moderator/Admin</button><button class="filter" data-filter="configurator">Configurator</button><button class="filter" data-filter="writer">Lore Writer</button><button class="filter" data-filter="host">Event Host</button><button class="filter" data-filter="marketer">TikTok Marketer</button></div>
+          <div class="search-wrap"><span>Search</span><input id="talentSearch" type="search" placeholder="Search skills, pricing, badges, or availability..." /></div>
+          <div class="talent-list">
+            <article class="talent-row" data-category="builder configurator"><span class="avatar emerald">B</span><div><h3>Builder profile type</h3><p>Portfolio/gallery, build styles, specialties, private server history, reviews, pricing, and availability.</p></div><strong>Available</strong></article>
+            <article class="talent-row" data-category="developer configurator"><span class="avatar diamond">D</span><div><h3>Plugin developer profile type</h3><p>Plugin categories, platform experience, delivery terms, verification badges, reviews, and escrow-ready offers.</p></div><strong>Limited slots</strong></article>
+            <article class="talent-row" data-category="staff host writer marketer"><span class="avatar purple">C</span><div><h3>Community operator profile type</h3><p>Moderator/admin work, event hosting, lore writing, TikTok marketing, media links, and reputation history.</p></div><strong>Open to work</strong></article>
+          </div>
+        </div>
+        <aside class="dashboard-card reveal">
+          <div class="dashboard-top"><span class="status-dot"></span><strong>Profile trust stack</strong></div>
+          <div class="profile-checklist"><span>Verification badges</span><span>Reviews and reputation</span><span>Portfolio proof</span><span>Social/media links</span><span>Availability status</span><span>Optional pricing</span></div>
+        </aside>
+      </section>
+    </main>
+    <footer class="footer"><a class="brand" href="index.html"><span class="brand-mark">C</span><span>CraftdIn</span></a><div class="footer-links"><a href="servers.html">Servers</a><a href="hiring.html">Hiring</a><a href="communities.html">Teams</a><a href="profiles.html">Profiles</a><a href="about.html">About Us</a></div></footer>
+  </div>
+  <div class="modal-backdrop" hidden><section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="close-modal" aria-label="Close modal">x</button><p class="section-kicker" id="modalKicker">Welcome back</p><h2 id="modalTitle">Log in to CraftdIn</h2><form><label>Email <input type="email" placeholder="you@server.com" /></label><label>Password <input type="password" placeholder="Password" /></label><button class="primary-button" type="button">Continue</button></form><p class="modal-note">Mockup only. Authentication flow preview for the product concept.</p></section></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servers to Play | CraftdIn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="nav">
+      <a class="brand" href="index.html"><span class="brand-mark">C</span><span>CraftdIn</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="servers.html">Servers to Play</a>
+        <a href="marketplace.html">Talent Marketplace</a>
+        <a href="hiring.html">Hiring</a>
+        <a href="communities.html">Teams</a>
+        <a href="profiles.html">Profiles</a>
+        <a href="about.html">About Us</a>
+      </nav>
+      <div class="nav-actions"><button class="ghost-button" data-modal="login">Log in</button><button class="primary-button small" data-modal="register">Join beta</button></div>
+      <button class="menu-button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </header>
+
+    <main>
+      <section class="page-hero reveal">
+        <p class="section-kicker">Servers to Play</p>
+        <h1>Find the right Minecraft server without digging through Discord ads.</h1>
+        <p>Browse servers by platform, playstyle, reputation, player activity, hiring status, and community structure.</p>
+      </section>
+
+      <section class="browser-layout">
+        <aside class="filter-panel reveal">
+          <h3>Filter servers</h3>
+          <div class="filters stacked" data-filter-group="server">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="java">Java</button>
+            <button class="filter" data-filter="bedrock">Bedrock</button>
+            <button class="filter" data-filter="smp">SMP</button>
+            <button class="filter" data-filter="anarchy">Anarchy</button>
+            <button class="filter" data-filter="long-term">Long-Term Building</button>
+            <button class="filter" data-filter="pvp">PvP</button>
+            <button class="filter" data-filter="creative">Creative</button>
+            <button class="filter" data-filter="economy">Economy</button>
+            <button class="filter" data-filter="roleplay">Roleplay</button>
+            <button class="filter" data-filter="minigames">Minigames</button>
+            <button class="filter" data-filter="modded">Modded</button>
+            <button class="filter" data-filter="vanilla">Vanilla</button>
+            <button class="filter" data-filter="survival">Survival</button>
+          </div>
+        </aside>
+        <div class="server-results reveal">
+          <div class="search-wrap"><span>Search</span><input id="serverSearch" type="search" placeholder="Search tags, platform, player style, or hiring status..." /></div>
+          <div class="server-list">
+            <article class="server-card" data-category="java smp long-term survival economy">
+              <div class="server-banner banner-emerald"><span>Server Banner</span></div>
+              <div class="server-body">
+                <h3>Verified SMP Server Page</h3>
+                <p>Profile structure for Java survival communities with long-term building, economy systems, player count, Discord access, staff visibility, and reputation.</p>
+                <div class="server-statline"><span>Live player count</span><span>Hiring open</span><span>Owner/staff visible</span><span>Reviews verified</span></div>
+                <div class="skill-tags"><span>Java</span><span>SMP</span><span>Survival</span><span>Long-Term Building</span><span>Economy</span></div>
+              </div>
+            </article>
+            <article class="server-card" data-category="bedrock pvp minigames survival">
+              <div class="server-banner banner-diamond"><span>Server Banner</span></div>
+              <div class="server-body">
+                <h3>Verified Crossplay Server Page</h3>
+                <p>Profile structure for Bedrock-friendly PvP and minigames communities with screenshots, activity metrics, Discord link, hiring status, and category tags.</p>
+                <div class="server-statline"><span>Live player count</span><span>Hiring limited</span><span>Staff roles listed</span><span>Reviews verified</span></div>
+                <div class="skill-tags"><span>Bedrock</span><span>PvP</span><span>Minigames</span><span>Survival</span></div>
+              </div>
+            </article>
+            <article class="server-card" data-category="java modded roleplay creative anarchy vanilla">
+              <div class="server-banner banner-portal"><span>Server Banner</span></div>
+              <div class="server-body">
+                <h3>Verified Specialty Server Page</h3>
+                <p>Profile structure for modded, roleplay, creative, anarchy, or vanilla communities with clear rules, screenshots, categories, staff, and reputation signals.</p>
+                <div class="server-statline"><span>Live player count</span><span>Hiring status</span><span>Discord link</span><span>Reputation summary</span></div>
+                <div class="skill-tags"><span>Java</span><span>Modded</span><span>Roleplay</span><span>Creative</span><span>Anarchy</span><span>Vanilla</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="detail-grid reveal">
+        <article class="detail-card"><h3>Server page anatomy</h3><p>Every listing is designed around banner/logo, screenshots, server description, player count, Discord link, staff list, hiring status, reviews, reputation, and tags.</p></article>
+        <article class="detail-card"><h3>Trust signals</h3><p>Clear ownership, verified links, moderation notes, review history, and transparent hiring status help players decide where to spend time.</p></article>
+        <article class="detail-card"><h3>Discoverability</h3><p>Players can search by platform, playstyle, community maturity, activity level, tags, and what kind of experience they want.</p></article>
+      </section>
+    </main>
+    <footer class="footer"><a class="brand" href="index.html"><span class="brand-mark">C</span><span>CraftdIn</span></a><div class="footer-links"><a href="marketplace.html">Marketplace</a><a href="hiring.html">Hiring</a><a href="communities.html">Teams</a><a href="profiles.html">Profiles</a><a href="about.html">About Us</a></div></footer>
+  </div>
+  <div class="modal-backdrop" hidden><section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="close-modal" aria-label="Close modal">x</button><p class="section-kicker" id="modalKicker">Welcome back</p><h2 id="modalTitle">Log in to CraftdIn</h2><form><label>Email <input type="email" placeholder="you@server.com" /></label><label>Password <input type="password" placeholder="Password" /></label><button class="primary-button" type="button">Continue</button></form><p class="modal-note">Mockup only. Authentication flow preview for the product concept.</p></section></div>
+  <script src="script.js"></script>
+</body>
+</html>
